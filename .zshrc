@@ -114,3 +114,6 @@ npx()  { _load_nvm; command npx  "$@"; }
 
 # Set default node version to latest
 alias nvm-set-default="nvm alias default node"
+
+# Added by LM Studio CLI tool (lms)
+export PATH="$PATH:/home/roland/.lmstudio/bin"
