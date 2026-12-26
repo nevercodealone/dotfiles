@@ -58,6 +58,10 @@ set nowritebackup
 set updatetime=300
 set signcolumn=yes
 
+" Always show the status line with file path and cursor position
+set laststatus=2
+set statusline=%f\ %m%r%=%l:%c\ \ %p%%\
+
 " Leader
 let mapleader = ","
 
