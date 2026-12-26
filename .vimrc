@@ -85,6 +85,13 @@ inoremap <expr> <CR> pumvisible() ? coc#_select_confirm() : "\<C-g>u\<CR>\<c-r>=
 
 " Fuzzy finder
 nnoremap ff :Files<CR>
+" Show each text match as two lines: file path on top, matching text below
+let g:fzf_vim = get(g:, 'fzf_vim', {})
+let g:fzf_vim.grep_multi_line = 1
+" Search text in all files (ripgrep)
+nnoremap fg :Rg<CR>
+" Search for the word under the cursor
+nnoremap <leader>fg :Rg <C-r><C-w><CR>
 nnoremap <leader>w :w!<CR>
 
 
