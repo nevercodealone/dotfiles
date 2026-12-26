@@ -39,6 +39,7 @@ ln -sf ~/dotfiles/xprofile ~/.xprofile
 - **vim-plug**: `curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim` then `:PlugInstall` in Vim
 - **coc.nvim extensions**: `:CocInstall coc-json coc-tsserver coc-html coc-css` in Vim
 - **delta** (git pager): `sudo apt install git-delta` or `cargo install git-delta`
+- **ripgrep** (text search in Vim via `fg` / `:Rg`): `sudo apt install ripgrep`
 - **xclip** / **wl-copy**: clipboard support for tmux mouse selection
 
 ## OpenCode
